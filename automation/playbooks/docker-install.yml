@@ -1,5 +1,5 @@
 - name: Install Docker CE (minimal)
-  hosts: deploy
+  hosts: all
   become: yes
 
   tasks:
